@@ -126,7 +126,7 @@ export default function Organizacoes() {
                 >
                   <LabelList
                     position="top"
-                    style={{ fontSize: 16, fontWeight: 700 }}
+                    style={{ fontSize: 24, fontWeight: 700 }}
                   />
                 </Bar>
               ))}
@@ -139,7 +139,7 @@ export default function Organizacoes() {
                 >
                   <LabelList
                     position="top"
-                    style={{ fontSize: 16, fontWeight: 700 }}
+                    style={{ fontSize: 24, fontWeight: 700 }}
                   />
                 </Bar>
               )}

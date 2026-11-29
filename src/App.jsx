@@ -14,7 +14,6 @@ import Sacramental from './pages/Sacramental';
 import Jejum from './pages/Jejum';
 const paginas = [
   { path: '/', label: 'Metas 2026', icon: '◉', comp: Painel },
-  { path: '/metas-2027', label: 'Metas 2027', icon: '◎', comp: Metas2027 },
   { path: '/batismos', label: 'Batismos mensais', icon: '↗', comp: Batismos },
   {
     path: '/organizacoes',
@@ -24,6 +23,7 @@ const paginas = [
   },
   { path: '/sacramental', label: 'Sacramental', icon: '▤', comp: Sacramental },
   { path: '/jejum', label: 'Jejum', icon: '◇', comp: Jejum },
+  { path: '/metas-2027', label: 'Metas 2027', icon: '◎', comp: Metas2027 },
 ];
 export default function App() {
   const [apresentar, setApresentar] = useState(false);

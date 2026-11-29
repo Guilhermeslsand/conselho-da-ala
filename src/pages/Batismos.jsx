@@ -93,7 +93,7 @@ export default function Batismos() {
                 <LabelList
                   dataKey="total"
                   position="top"
-                  style={{ fontSize: 17, fontWeight: 700, fill: cores.teal }}
+                  style={{ fontSize: 24, fontWeight: 700, fill: cores.teal }}
                 />
               </Bar>
               {mostrarMeta && (
@@ -106,7 +106,7 @@ export default function Batismos() {
                   <LabelList
                     dataKey="metaMensal"
                     position="top"
-                    style={{ fontSize: 17, fontWeight: 700, fill: cores.amber }}
+                    style={{ fontSize: 24, fontWeight: 700, fill: cores.amber }}
                   />
                 </Bar>
               )}
@@ -131,7 +131,7 @@ export default function Batismos() {
               >
                 <LabelList
                   position="bottom"
-                  style={{ fontSize: 22, fontWeight: 700, fill: cores.teal }}
+                  style={{ fontSize: 24, fontWeight: 700, fill: cores.teal }}
                 />
               </Line>
               {mostrarMeta && (
@@ -145,7 +145,7 @@ export default function Batismos() {
                 >
                   <LabelList
                     position="top"
-                    style={{ fontSize: 22, fontWeight: 700, fill: cores.amber }}
+                    style={{ fontSize: 24, fontWeight: 700, fill: cores.amber }}
                   />
                 </Line>
               )}

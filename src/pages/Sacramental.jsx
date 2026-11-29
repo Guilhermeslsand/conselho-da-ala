@@ -177,7 +177,7 @@ export default function Sacramental() {
                 <LabelList
                   position="top"
                   formatter={(v) => (v == null ? '' : numero(v, 0))}
-                  style={{ fontSize: 15, fontWeight: 700, fill: cores.teal }}
+                  style={{ fontSize: 20, fontWeight: 700, fill: cores.teal }}
                 />
               )}
             </Line>

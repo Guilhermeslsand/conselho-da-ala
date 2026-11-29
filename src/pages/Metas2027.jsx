@@ -135,7 +135,7 @@ export default function Metas2027() {
                   <LabelList
                     position="right"
                     formatter={(v) => `${numero(v, 0)}%`}
-                    style={{ fontSize: 15, fontWeight: 700 }}
+                    style={{ fontSize: 24, fontWeight: 700 }}
                   />
                 </Bar>
               </>
@@ -150,7 +150,7 @@ export default function Metas2027() {
                   <LabelList
                     position="right"
                     formatter={(v) => `${numero(v, 0)}`}
-                    style={{ fontSize: 15, fontWeight: 700 }}
+                    style={{ fontSize: 24, fontWeight: 700 }}
                   />
                 </Bar>
                 <Bar
@@ -162,7 +162,7 @@ export default function Metas2027() {
                   <LabelList
                     position="right"
                     formatter={(v) => `${numero(v, 0)}`}
-                    style={{ fontSize: 15, fontWeight: 700 }}
+                    style={{ fontSize: 24, fontWeight: 700 }}
                   />
                 </Bar>
               </>

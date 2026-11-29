@@ -96,7 +96,7 @@ export default function Jejum() {
             >
               <LabelList
                 position="top"
-                style={{ fontSize: 17, fontWeight: 700, fill: cores.teal }}
+                style={{ fontSize: 20, fontWeight: 700, fill: cores.teal }}
               />
             </Bar>
           </BarChart>
