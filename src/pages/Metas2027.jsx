@@ -54,7 +54,7 @@ export default function Metas2027() {
       <div className="summary-grid">
         <Card titulo="Indicadores planejados" valor={base.length} />
         <Card
-          titulo="Base já no nível da meta"
+          titulo="Indicadores já no nível da meta"
           valor={base.filter((x) => x.real >= x.meta).length}
           descricao="Comparação com 2026"
           cor="green"
@@ -128,13 +128,13 @@ export default function Metas2027() {
                 />
                 <Bar
                   dataKey="progresso"
-                  name="Base 2026 / meta 2027"
+                  name="Indicadores 2026 / meta 2027"
                   fill={cores.teal}
                   radius={[0, 5, 5, 0]}
                 >
                   <LabelList
                     position="right"
-                    formatter={(v) => `${numero(v, 1)}%`}
+                    formatter={(v) => `${numero(v, 0)}%`}
                     style={{ fontSize: 15, fontWeight: 700 }}
                   />
                 </Bar>
@@ -143,16 +143,28 @@ export default function Metas2027() {
               <>
                 <Bar
                   dataKey="real"
-                  name="Base 2026"
+                  name="Resultado 2026"
                   fill={cores.teal}
                   radius={[0, 4, 4, 0]}
-                />
+                >
+                  <LabelList
+                    position="right"
+                    formatter={(v) => `${numero(v, 0)}`}
+                    style={{ fontSize: 15, fontWeight: 700 }}
+                  />
+                </Bar>
                 <Bar
                   dataKey="meta"
                   name="Meta 2027"
                   fill={cores.navy}
                   radius={[0, 4, 4, 0]}
-                />
+                >
+                  <LabelList
+                    position="right"
+                    formatter={(v) => `${numero(v, 0)}`}
+                    style={{ fontSize: 15, fontWeight: 700 }}
+                  />
+                </Bar>
               </>
             )}
           </BarChart>

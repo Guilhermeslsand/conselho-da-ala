@@ -60,7 +60,7 @@ export default function Batismos() {
           ]}
         />
         <Check
-          label="Exibir meta planejada"
+          label="Estimativa de quantos batismos por mês para alcançar a meta"
           checked={mostrarMeta}
           onChange={setMostrarMeta}
         />
@@ -102,7 +102,13 @@ export default function Batismos() {
                   name="Meta mensal planejada"
                   fill={cores.amber}
                   radius={[5, 5, 0, 0]}
-                />
+                >
+                  <LabelList
+                    dataKey="metaMensal"
+                    position="top"
+                    style={{ fontSize: 17, fontWeight: 700, fill: cores.amber }}
+                  />
+                </Bar>
               )}
             </BarChart>
           ) : (
@@ -120,12 +126,12 @@ export default function Batismos() {
                 name="Batismos acumulados"
                 stroke={cores.teal}
                 strokeWidth={4}
-                dot={{ r: 5 }}
+                dot={{ r: 2 }}
                 connectNulls={false}
               >
                 <LabelList
-                  position="top"
-                  style={{ fontSize: 17, fontWeight: 700, fill: cores.teal }}
+                  position="bottom"
+                  style={{ fontSize: 22, fontWeight: 700, fill: cores.teal }}
                 />
               </Line>
               {mostrarMeta && (
@@ -135,8 +141,13 @@ export default function Batismos() {
                   stroke={cores.amber}
                   strokeWidth={3}
                   strokeDasharray="8 5"
-                  dot={{ r: 3 }}
-                />
+                  dot={{ r: 2 }}
+                >
+                  <LabelList
+                    position="top"
+                    style={{ fontSize: 22, fontWeight: 700, fill: cores.amber }}
+                  />
+                </Line>
               )}
             </LineChart>
           )}

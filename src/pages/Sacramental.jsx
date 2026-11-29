@@ -57,12 +57,12 @@ export default function Sacramental() {
       <div className="summary-grid">
         <Card
           titulo={`Média anual · ${ano}`}
-          valor={numero(avg, 1)}
+          valor={numero(avg, 0)}
           descricao={`${dias.length} reuniões registradas`}
         />
         <Card
           titulo={`Média de ${ultimo.mes}`}
-          valor={numero(ultimo.media, 1)}
+          valor={numero(ultimo.media, 0)}
           descricao={`${ultimo.reunioes} reuniões`}
         />
         <Card
@@ -139,7 +139,7 @@ export default function Sacramental() {
             )}
             {eixoY({
               domain: [
-                0,
+                80,
                 Math.ceil(
                   Math.max(
                     ...dias.map((x) => x.valor),
@@ -152,18 +152,18 @@ export default function Sacramental() {
             })}
             {tooltip}
             {legenda}
-            {anual && referencia(avg, cores.navy, `Média ${numero(avg, 1)}`)}
+            {anual && referencia(avg, cores.navy, `Média ${numero(avg, 0)}`)}
             {m26 &&
               referencia(
                 metas.meta2026,
                 cores.amber,
-                `Meta 2026 · ${metas.meta2026}`
+                `Meta 2026 · ${metas.meta2026}`,
               )}
             {m27 &&
               referencia(
                 metas.meta2027,
                 cores.purple,
-                `Meta 2027 · ${metas.meta2027}`
+                `Meta 2027 · ${metas.meta2027}`,
               )}
             <Line
               dataKey={modo === 'mensal' ? 'media' : 'valor'}
@@ -176,7 +176,7 @@ export default function Sacramental() {
               {modo === 'mensal' && (
                 <LabelList
                   position="top"
-                  formatter={(v) => (v == null ? '' : numero(v, 1))}
+                  formatter={(v) => (v == null ? '' : numero(v, 0))}
                   style={{ fontSize: 15, fontWeight: 700, fill: cores.teal }}
                 />
               )}

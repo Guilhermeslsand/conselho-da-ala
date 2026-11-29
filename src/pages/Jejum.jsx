@@ -30,6 +30,7 @@ export default function Jejum() {
   const [mostrarMeta, setMeta] = useState(true);
   const [vezes, setVezes] = useState(5);
   const freq = frequenciasJejum(jejum.frequencias, vezes);
+  const variavel = Math.round(total/pessoas);
   return (
     <>
       <Cabecalho
@@ -40,13 +41,13 @@ export default function Jejum() {
       <div className="summary-grid">
         <Card
           titulo="Média mensal"
-          valor={numero(avg, 1)}
-          descricao="Meses com registros"
+          valor={numero(avg, 0)}
+          descricao="Essa é média de quantas pessoas jejuam por mês."
         />
         <Card
-          titulo="Participações no ano"
-          valor={total}
-          descricao="Soma das participações mensais"
+          titulo="Média de meses por participantes"
+          valor={variavel}
+          descricao="Média de doações contado os 69 doadores"
         />
         <Card
           titulo="Pessoas que participaram"
